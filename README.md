@@ -1,2 +1,2 @@
 # html-css
-Curo de html
+Curso de html
