@@ -1,2 +1,2 @@
 # html-css
-Curso de html
+**Curso** de *html* feito por mim diretamente no GitHub"
